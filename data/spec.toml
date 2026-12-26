@@ -1,0 +1,33 @@
+# The protocol facts the checks use. Change this file when a spec changes, not the scripts.
+[x402]
+version = 2
+repository = "https://github.com/x402-foundation/x402"
+commit = "dcd6d4f6ad32c9bcb4d917426acb773334ed003f"
+read_on = 2026-12-23
+header = "PAYMENT-REQUIRED"
+required = ["x402Version", "resource", "accepts"]
+accepts_required = ["scheme", "network", "amount", "asset", "payTo", "maxTimeoutSeconds"]
+supported_required = ["kinds", "extensions", "signers"]
+kind_required = ["x402Version", "scheme", "network"]
+
+[mpp]
+repository = "https://github.com/tempoxyz/mpp-specs"
+commit = "790405233627"
+document = "specs/core/draft-httpauth-payment-01.md"
+read_on = 2026-12-23
+header = "WWW-Authenticate"
+scheme = "Payment"
+required = ["id", "realm", "method", "intent", "request"]
+
+# Names for networks in the README. Any other CAIP-2 id is shown as it is.
+[networks]
+"eip155:1" = "Ethereum"
+"eip155:10" = "Optimism"
+"eip155:137" = "Polygon"
+"eip155:4217" = "Tempo"
+"eip155:8453" = "Base"
+"eip155:42161" = "Arbitrum"
+"eip155:43114" = "Avalanche"
+"eip155:84532" = "Base Sepolia"
+"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp" = "Solana"
+"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1" = "Solana devnet"

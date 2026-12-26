@@ -1,0 +1,34 @@
+# Words that mean a token, investment or gambling pitch. Whole words, any case.
+airdrop
+airdrops
+presale
+pre-sale
+token sale
+ico
+ido
+tokenomics
+launchpad
+memecoin
+memecoins
+meme coin
+staking
+yield farming
+trading bot
+trading signals
+trading signal
+price prediction
+to the moon
+100x
+invest
+investment
+investments
+investor
+investors
+guaranteed returns
+passive income
+profit
+profits
+casino
+betting
+gambling
+lottery
