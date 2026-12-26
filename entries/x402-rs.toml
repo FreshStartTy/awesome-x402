@@ -1,0 +1,6 @@
+name = "x402-rs"
+kind = "sdk"
+protocol = "x402"
+url = "https://github.com/x402-rs/x402-rs"
+docs_url = "https://docs.rs/x402-axum"
+blurb = "Rust crates for Axum and Reqwest, and a facilitator server that you can run."

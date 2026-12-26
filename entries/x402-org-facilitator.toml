@@ -1,0 +1,7 @@
+name = "x402.org Facilitator"
+kind = "facilitator"
+protocol = "x402"
+url = "https://www.x402.org"
+docs_url = "https://docs.x402.org/core-concepts/facilitator"
+blurb = "Public facilitator of the x402 project for development on test networks."
+endpoint = "https://x402.org/facilitator"
