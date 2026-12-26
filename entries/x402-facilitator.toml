@@ -1,0 +1,6 @@
+name = "x402-facilitator"
+kind = "tool"
+protocol = "x402"
+url = "https://github.com/second-state/x402-facilitator"
+docs_url = "https://docs.rs/x402-facilitator"
+blurb = "Facilitator server in Rust that you host yourself, forked from x402-rs."

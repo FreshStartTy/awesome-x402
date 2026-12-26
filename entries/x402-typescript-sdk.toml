@@ -1,0 +1,6 @@
+name = "x402 TypeScript SDK"
+kind = "sdk"
+protocol = "x402"
+url = "https://github.com/x402-foundation/x402/tree/main/typescript"
+docs_url = "https://docs.x402.org/getting-started/quickstart-for-sellers"
+blurb = "Client, server and facilitator packages for Express, Fastify, Hono and Next.js. Go and Java SDKs are in the same repository."
