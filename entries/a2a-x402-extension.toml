@@ -1,0 +1,6 @@
+name = "A2A x402 Extension"
+kind = "sdk"
+protocol = "x402"
+url = "https://github.com/google-agentic-commerce/a2a-x402"
+docs_url = "https://github.com/google-agentic-commerce/a2a-x402/blob/main/spec/v0.2/spec.md"
+blurb = "Adds x402 payments to the Agent2Agent protocol, with a specification and a Python library."
