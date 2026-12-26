@@ -1,0 +1,254 @@
+{
+  "checked": "2026-12-23",
+  "entries": {
+    "a2a-x402-extension": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T02:27:33Z",
+      "state": "ok"
+    },
+    "agentmail": {
+      "state": "ok",
+      "amount": "2000000",
+      "scheme": "exact",
+      "live_price": "2 USDC"
+    },
+    "alchemy-rpc": {
+      "state": "ok",
+      "amount": "1000",
+      "scheme": "exact",
+      "live_price": "0.001 USDC"
+    },
+    "apify": {
+      "state": "ok",
+      "amount": "1000000",
+      "scheme": "exact",
+      "live_price": "1 USDC"
+    },
+    "blockrun": {
+      "state": "ok",
+      "amount": "2000",
+      "scheme": "exact",
+      "live_price": "0.002 USDC"
+    },
+    "blockscout": {
+      "state": "ok",
+      "amount": "2000",
+      "scheme": "exact",
+      "live_price": "0.002 USDC"
+    },
+    "builtwith": {
+      "state": "ok",
+      "amount": "49500",
+      "scheme": "exact",
+      "live_price": "0.0495 USDC"
+    },
+    "circle-facilitator-service": {
+      "state": "ok",
+      "networks": [
+        "eip155:137",
+        "eip155:5042",
+        "eip155:5042002",
+        "eip155:80002",
+        "eip155:8453",
+        "eip155:84532"
+      ]
+    },
+    "exa": {
+      "state": "ok",
+      "amount": "7000",
+      "scheme": "exact",
+      "live_price": "0.007 USDC"
+    },
+    "kobaru": {
+      "state": "ok",
+      "networks": [
+        "eip155:1187947933",
+        "eip155:324705682",
+        "eip155:8453",
+        "eip155:84532",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"
+      ]
+    },
+    "mpmworld": {
+      "state": "ok",
+      "amount": "5000",
+      "scheme": "exact",
+      "live_price": "0.005 USDC"
+    },
+    "mpp-rs": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T09:13:49Z",
+      "state": "ok"
+    },
+    "mppx": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T10:01:04Z",
+      "state": "ok"
+    },
+    "neynar": {
+      "state": "ok",
+      "amount": "10000",
+      "live_price": "0.01 pathUSD"
+    },
+    "official-records-hub": {
+      "state": "ok",
+      "amount": "10000",
+      "scheme": "exact",
+      "live_price": "0.01 USDC"
+    },
+    "openfacilitator": {
+      "state": "ok",
+      "networks": [
+        "eip155:8453",
+        "eip155:84532",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
+        "stacks:2147483648"
+      ]
+    },
+    "orizn-visa-api": {
+      "state": "ok",
+      "amount": "30000",
+      "scheme": "exact",
+      "live_price": "0.03 USDC"
+    },
+    "orthogonal": {
+      "state": "ok",
+      "amount": "1000",
+      "scheme": "exact",
+      "live_price": "0.001 USDC"
+    },
+    "pay": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T22:53:14Z",
+      "state": "ok"
+    },
+    "pay-kit": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T02:27:38Z",
+      "state": "ok"
+    },
+    "perplexity-by-locus": {
+      "state": "ok",
+      "amount": "1000",
+      "scheme": "upto",
+      "live_price": "0.001 USDC"
+    },
+    "pinata-ipfs-uploads": {
+      "state": "ok",
+      "amount": "1000",
+      "scheme": "exact",
+      "live_price": "0.001 USDC"
+    },
+    "polygon-x402-facilitator": {
+      "state": "ok",
+      "networks": [
+        "eip155:137"
+      ]
+    },
+    "postalform": {
+      "state": "ok",
+      "amount": "3400000",
+      "scheme": "exact",
+      "live_price": "3.4 USDC"
+    },
+    "pympp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T07:31:40Z",
+      "state": "ok"
+    },
+    "quicknode-rpc": {
+      "state": "ok",
+      "amount": "1000",
+      "scheme": "exact",
+      "live_price": "0.001 USDC"
+    },
+    "slyd-compute": {
+      "state": "ok",
+      "amount": "1000",
+      "scheme": "exact",
+      "live_price": "0.001 USDC"
+    },
+    "stableemail": {
+      "state": "ok",
+      "amount": "20000",
+      "scheme": "exact",
+      "live_price": "0.02 USDC"
+    },
+    "stableenrich": {
+      "state": "ok",
+      "amount": "10000",
+      "scheme": "exact",
+      "live_price": "0.01 USDC"
+    },
+    "stabletravel": {
+      "state": "ok",
+      "amount": "4000",
+      "scheme": "exact",
+      "live_price": "0.004 USDC"
+    },
+    "strale": {
+      "state": "ok",
+      "amount": "54000",
+      "scheme": "exact",
+      "live_price": "0.054 USDC"
+    },
+    "telnyx-text-to-speech": {
+      "state": "ok",
+      "amount": "18000",
+      "scheme": "exact",
+      "live_price": "0.018 USDC"
+    },
+    "the-graph": {
+      "state": "ok",
+      "amount": "10000",
+      "scheme": "exact",
+      "live_price": "0.01 USDC"
+    },
+    "wolfram-alpha-by-sponge": {
+      "state": "ok",
+      "amount": "10000",
+      "scheme": "exact",
+      "live_price": "0.01 USDC"
+    },
+    "x402-facilitator": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-04-20T02:19:57Z",
+      "state": "ok"
+    },
+    "x402-org-facilitator": {
+      "state": "ok",
+      "networks": [
+        "algorand:SGO1GKSzyE7IEPItTxCByw9x8FmnrCDe",
+        "aptos:2",
+        "eip155:84532",
+        "hedera:testnet",
+        "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
+        "stellar:testnet",
+        "xrpl:1"
+      ]
+    },
+    "x402-python-sdk": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T23:51:22Z",
+      "state": "ok"
+    },
+    "x402-rs": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-07-13T10:50:49Z",
+      "state": "ok"
+    },
+    "x402-typescript-sdk": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T23:51:22Z",
+      "state": "ok"
+    },
+    "you-com-search": {
+      "state": "ok",
+      "amount": "5000",
+      "scheme": "exact",
+      "live_price": "0.005 USDC"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# Shorteners, tunnels, free preview hosts and token launchpads. A service needs a domain of its own.
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+lnkd.in
+linktr.ee
+t.me
+discord.gg
+trycloudflare.com
+ngrok.io
+ngrok.app
+ngrok-free.app
+duckdns.org
+synology.me
+pump.fun
+four.meme
+virtuals.io
+pinksale.finance
+clanker.world
+letsbonk.fun
