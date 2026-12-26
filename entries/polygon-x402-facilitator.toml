@@ -1,0 +1,7 @@
+name = "Polygon x402 Facilitator"
+kind = "facilitator"
+protocol = "x402"
+url = "https://docs.polygon.technology/payment-services/agentic-payments/x402/intro"
+docs_url = "https://docs.polygon.technology/payment-services/agentic-payments/x402/reference"
+blurb = "Verifies and settles USDC payments on Polygon mainnet, run by Polygon."
+endpoint = "https://x402.polygon.technology"
