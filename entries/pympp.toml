@@ -1,0 +1,6 @@
+name = "pympp"
+kind = "sdk"
+protocol = "mpp"
+url = "https://github.com/tempoxyz/pympp"
+docs_url = "https://mpp.dev/sdk/python"
+blurb = "Python SDK for servers and clients, with FastAPI support and Tempo and Stripe payments."
