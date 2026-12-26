@@ -1,0 +1,7 @@
+name = "OpenFacilitator"
+kind = "facilitator"
+protocol = "x402"
+url = "https://www.openfacilitator.io"
+docs_url = "https://www.openfacilitator.io/docs"
+blurb = "Free and open source, for Base, Solana and Stacks, with no account."
+endpoint = "https://pay.openfacilitator.io"

@@ -1,0 +1,6 @@
+name = "Pay Kit"
+kind = "sdk"
+protocol = "x402"
+url = "https://github.com/solana-foundation/pay-kit"
+docs_url = "https://pay.sh/docs/sdk"
+blurb = "Stablecoin paywall for HTTP routes in nine languages, over x402 and MPP on Solana."
