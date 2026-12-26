@@ -1,0 +1,76 @@
+name: Add an x402 entry
+description: Suggest a paid API, facilitator, SDK or tool (if you cannot open a PR)
+title: "Add: "
+labels: [add-entry]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [service, facilitator, sdk, tool]
+    validations:
+      required: true
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: Protocol
+      options: [x402, mpp]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website (for an SDK or tool, the GitHub repository)
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Documentation page
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: input
+    id: endpoint
+    attributes:
+      label: Endpoint that answers 402 without payment (for a facilitator, the base URL)
+      placeholder: https://api.example.com/v1/weather
+  - type: dropdown
+    id: method
+    attributes:
+      label: Method (services only)
+      options: [GET, POST]
+  - type: input
+    id: network
+    attributes:
+      label: Network from your 402 (services only)
+      placeholder: eip155:8453
+  - type: input
+    id: asset
+    attributes:
+      label: Asset from your 402 (services only)
+  - type: input
+    id: price
+    attributes:
+      label: Price of that call (services only)
+      placeholder: 0.01 USDC
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Rules
+      options:
+        - label: It is not a token, presale, airdrop, trading, investment, gambling or adult service.
+          required: true
+        - label: I run or maintain this project.
