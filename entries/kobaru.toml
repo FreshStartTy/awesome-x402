@@ -1,0 +1,7 @@
+name = "Kobaru"
+kind = "facilitator"
+protocol = "x402"
+url = "https://www.kobaru.io"
+docs_url = "https://docs.kobaru.io"
+blurb = "Public verify and settle endpoints for Solana, Base and SKALE, with no account."
+endpoint = "https://gateway.kobaru.io"

@@ -1,0 +1,6 @@
+name = "Pay"
+kind = "tool"
+protocol = "x402"
+url = "https://github.com/solana-foundation/pay"
+docs_url = "https://pay.sh/docs"
+blurb = "Command line tool and MCP server that pay x402 and MPP requests after you approve them."

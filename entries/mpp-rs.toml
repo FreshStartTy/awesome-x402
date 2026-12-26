@@ -1,0 +1,6 @@
+name = "mpp-rs"
+kind = "sdk"
+protocol = "mpp"
+url = "https://github.com/tempoxyz/mpp-rs"
+docs_url = "https://mpp.dev/sdk/rust"
+blurb = "Rust SDK for servers that charge with Tempo or Stripe, and for clients that pay the challenge."

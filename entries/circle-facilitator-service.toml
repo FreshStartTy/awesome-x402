@@ -1,0 +1,7 @@
+name = "Circle Facilitator Service"
+kind = "facilitator"
+protocol = "x402"
+url = "https://developers.circle.com/x402-facilitators"
+docs_url = "https://developers.circle.com/facilitator-service"
+blurb = "Settles USDC on Arc, Base and Polygon. A Circle API key is needed except for the test trial."
+endpoint = "https://api.circle.com/v1/facilitator/x402"
