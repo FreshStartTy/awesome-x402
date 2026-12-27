@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 40,
+  "count": 41,
   "entries": [
     {
       "slug": "a2a-x402-extension",
@@ -153,6 +153,24 @@
         "eip155:84532"
       ],
       "health": "ok",
+      "checked": "2026-12-23"
+    },
+    {
+      "slug": "clayton-cybersecurity",
+      "name": "Clayton Cybersecurity",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://claytoncyber.com",
+      "docs_url": "https://claytoncyber.com/.well-known/x402.json",
+      "blurb": "Deterministic security triage, passive OSINT, cryptographic notarization, and compliance APIs for AI agents on Base USDC.",
+      "endpoint": "https://claytoncyber.com/api/agent/x402?service=fast-lane",
+      "method": "GET",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.01 USDC",
+      "facilitator": "https://facilitator.payai.network",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-23"
     },
     {

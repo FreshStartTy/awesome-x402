@@ -14,7 +14,7 @@ With x402, a program pays for a single API request over HTTP. The server answers
 
 `README.md`, `entries.json` and `docs/` are generated after the merge: do not edit them. No tokens, presales, airdrops or investment offers. Review within 48 hours. No fork? Use the "Add an x402 entry" issue form.
 
-**40 entries**. On 2026-12-23, 25 of 25 paid APIs answered an unpaid call with a valid 402.
+**41 entries**. On 2026-12-23, 25 of 26 paid APIs answered an unpaid call with a valid 402.
 
 ## Contents
 
@@ -36,6 +36,7 @@ The last check called each endpoint once without paying. The price is for that c
 - [BlockRun](https://blockrun.ai) - Chat, image, video, music and speech models behind one API. [Docs](https://blockrun.ai/docs), `POST https://blockrun.ai/api/v1/chat/completions`, 0.002 USDC on Base.
 - [Blockscout](https://www.blockscout.com) - Block explorer data for many chains: addresses, transactions, tokens and network statistics. [Docs](https://docs.blockscout.com/devs/x402-payments), `GET https://api.blockscout.com/1/api/v2/stats`, 0.002 USDC on Base.
 - [BuiltWith](https://builtwith.com) - Lists the technologies that a website uses, one domain per call. [Docs](https://api.builtwith.com/), `GET https://api.builtwith.com/agent/domain`, 0.0495 USDC on Base.
+- [Clayton Cybersecurity](https://claytoncyber.com) - Deterministic security triage, passive OSINT, cryptographic notarization, and compliance APIs for AI agents on Base USDC. [Docs](https://claytoncyber.com/.well-known/x402.json), `GET https://claytoncyber.com/api/agent/x402`, 0.01 USDC on Base.
 - [Exa](https://exa.ai) - Web search that returns ranked pages, with their text or highlights on request. [Docs](https://exa.ai/docs/integrations/payments/x402/quickstart), `POST https://api.exa.ai/search`, 0.007 USDC on Base.
 - [mpmworld](https://mpmworld.com) - Checks a software package for known malware and vulnerabilities before you install it. [Docs](https://mpmworld.com/docs), `GET https://api.mpmworld.com/v1/check/package`, 0.005 USDC on Base.
 - [Neynar](https://neynar.com) - Farcaster data: users, casts and feeds of the social network. [Docs](https://docs.neynar.com/reference/fetch-bulk-users), `GET https://api.neynar.com/v2/farcaster/user/bulk`, 0.01 pathUSD on Tempo, MPP.
