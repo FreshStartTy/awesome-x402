@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "entries": {
     "a2a-x402-extension": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T02:27:33Z",
+      "pushed_at": "2026-12-28T04:36:01Z",
       "state": "ok"
     },
     "agentmail": {
@@ -53,6 +53,12 @@
         "eip155:84532"
       ]
     },
+    "clayton-cybersecurity": {
+      "state": "ok",
+      "amount": "10000",
+      "scheme": "exact",
+      "live_price": "0.01 USDC"
+    },
     "exa": {
       "state": "ok",
       "amount": "7000",
@@ -78,12 +84,12 @@
     },
     "mpp-rs": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T09:13:49Z",
+      "pushed_at": "2026-12-28T15:25:23Z",
       "state": "ok"
     },
     "mppx": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T10:01:04Z",
+      "pushed_at": "2026-12-28T08:18:59Z",
       "state": "ok"
     },
     "neynar": {
@@ -121,12 +127,12 @@
     },
     "pay": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T22:53:14Z",
+      "pushed_at": "2026-12-24T14:40:03Z",
       "state": "ok"
     },
     "pay-kit": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T02:27:38Z",
+      "pushed_at": "2026-12-24T15:02:30Z",
       "state": "ok"
     },
     "perplexity-by-locus": {
@@ -155,7 +161,7 @@
     },
     "pympp": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T07:31:40Z",
+      "pushed_at": "2026-12-28T15:24:10Z",
       "state": "ok"
     },
     "quicknode-rpc": {
@@ -231,7 +237,7 @@
     },
     "x402-python-sdk": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-22T23:51:22Z",
+      "pushed_at": "2026-12-27T09:19:06Z",
       "state": "ok"
     },
     "x402-rs": {
@@ -241,7 +247,7 @@
     },
     "x402-typescript-sdk": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-22T23:51:22Z",
+      "pushed_at": "2026-12-27T09:19:06Z",
       "state": "ok"
     },
     "you-com-search": {

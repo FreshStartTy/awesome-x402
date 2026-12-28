@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "count": 41,
   "entries": [
     {
@@ -12,7 +12,7 @@
       "blurb": "Adds x402 payments to the Agent2Agent protocol, with a specification and a Python library.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "agentmail",
@@ -32,7 +32,7 @@
       "scheme": "exact",
       "live_price": "2 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "alchemy-rpc",
@@ -52,7 +52,7 @@
       "scheme": "exact",
       "live_price": "0.001 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "apify",
@@ -72,7 +72,7 @@
       "scheme": "exact",
       "live_price": "1 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "blockrun",
@@ -92,7 +92,7 @@
       "scheme": "exact",
       "live_price": "0.002 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "blockscout",
@@ -112,7 +112,7 @@
       "scheme": "exact",
       "live_price": "0.002 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "builtwith",
@@ -132,7 +132,7 @@
       "scheme": "exact",
       "live_price": "0.0495 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "circle-facilitator-service",
@@ -153,7 +153,7 @@
         "eip155:84532"
       ],
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "clayton-cybersecurity",
@@ -170,8 +170,11 @@
       "price": "0.01 USDC",
       "facilitator": "https://facilitator.payai.network",
       "maintainer": false,
-      "health": "unchecked",
-      "checked": "2026-12-23"
+      "amount": "10000",
+      "scheme": "exact",
+      "live_price": "0.01 USDC",
+      "health": "ok",
+      "checked": "2026-12-28"
     },
     {
       "slug": "exa",
@@ -191,7 +194,7 @@
       "scheme": "exact",
       "live_price": "0.007 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "kobaru",
@@ -212,7 +215,7 @@
         "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"
       ],
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "mpmworld",
@@ -232,7 +235,7 @@
       "scheme": "exact",
       "live_price": "0.005 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "mpp-rs",
@@ -244,7 +247,7 @@
       "blurb": "Rust SDK for servers that charge with Tempo or Stripe, and for clients that pay the challenge.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "mppx",
@@ -256,7 +259,7 @@
       "blurb": "TypeScript SDK for servers and clients, with a command line tool and a payments proxy.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "neynar",
@@ -275,7 +278,7 @@
       "amount": "10000",
       "live_price": "0.01 pathUSD",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "official-records-hub",
@@ -295,7 +298,7 @@
       "scheme": "exact",
       "live_price": "0.01 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "openfacilitator",
@@ -315,7 +318,7 @@
         "stacks:2147483648"
       ],
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "orizn-visa-api",
@@ -335,7 +338,7 @@
       "scheme": "exact",
       "live_price": "0.03 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "orthogonal",
@@ -355,7 +358,7 @@
       "scheme": "exact",
       "live_price": "0.001 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "pay",
@@ -367,7 +370,7 @@
       "blurb": "Command line tool and MCP server that pay x402 and MPP requests after you approve them.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "pay-kit",
@@ -379,7 +382,7 @@
       "blurb": "Stablecoin paywall for HTTP routes in nine languages, over x402 and MPP on Solana.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "perplexity-by-locus",
@@ -399,7 +402,7 @@
       "scheme": "upto",
       "live_price": "0.001 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "pinata-ipfs-uploads",
@@ -419,7 +422,7 @@
       "scheme": "exact",
       "live_price": "0.001 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "polygon-x402-facilitator",
@@ -435,7 +438,7 @@
         "eip155:137"
       ],
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "postalform",
@@ -455,7 +458,7 @@
       "scheme": "exact",
       "live_price": "3.4 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "pympp",
@@ -467,7 +470,7 @@
       "blurb": "Python SDK for servers and clients, with FastAPI support and Tempo and Stripe payments.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "quicknode-rpc",
@@ -487,7 +490,7 @@
       "scheme": "exact",
       "live_price": "0.001 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "slyd-compute",
@@ -507,7 +510,7 @@
       "scheme": "exact",
       "live_price": "0.001 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "stableemail",
@@ -527,7 +530,7 @@
       "scheme": "exact",
       "live_price": "0.02 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "stableenrich",
@@ -547,7 +550,7 @@
       "scheme": "exact",
       "live_price": "0.01 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "stabletravel",
@@ -567,7 +570,7 @@
       "scheme": "exact",
       "live_price": "0.004 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "strale",
@@ -587,7 +590,7 @@
       "scheme": "exact",
       "live_price": "0.054 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "telnyx-text-to-speech",
@@ -607,7 +610,7 @@
       "scheme": "exact",
       "live_price": "0.018 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "the-graph",
@@ -627,7 +630,7 @@
       "scheme": "exact",
       "live_price": "0.01 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "wolfram-alpha-by-sponge",
@@ -647,7 +650,7 @@
       "scheme": "exact",
       "live_price": "0.01 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "x402-python-sdk",
@@ -659,7 +662,7 @@
       "blurb": "Client, server and facilitator code, with support for FastAPI, Flask, HTTPX and Requests.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "x402-typescript-sdk",
@@ -671,7 +674,7 @@
       "blurb": "Client, server and facilitator packages for Express, Fastify, Hono and Next.js. Go and Java SDKs are in the same repository.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "x402-facilitator",
@@ -683,7 +686,7 @@
       "blurb": "Facilitator server in Rust that you host yourself, forked from x402-rs.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "x402-rs",
@@ -695,7 +698,7 @@
       "blurb": "Rust crates for Axum and Reqwest, and a facilitator server that you can run.",
       "maintainer": false,
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "x402-org-facilitator",
@@ -717,7 +720,7 @@
         "xrpl:1"
       ],
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "slug": "you-com-search",
@@ -737,7 +740,7 @@
       "scheme": "exact",
       "live_price": "0.005 USDC",
       "health": "ok",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     }
   ]
 }

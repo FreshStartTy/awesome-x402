@@ -14,7 +14,7 @@ With x402, a program pays for a single API request over HTTP. The server answers
 
 `README.md`, `entries.json` and `docs/` are generated after the merge: do not edit them. No tokens, presales, airdrops or investment offers. Review within 48 hours. No fork? Use the "Add an x402 entry" issue form.
 
-**41 entries**. On 2026-12-23, 25 of 26 paid APIs answered an unpaid call with a valid 402.
+**41 entries**. On 2026-12-28, 26 of 26 paid APIs answered an unpaid call with a valid 402.
 
 ## Contents
 
