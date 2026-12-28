@@ -1,0 +1,13 @@
+name = "R7Lab GEO Audit"
+kind = "service"
+protocol = "x402"
+url = "https://r7ai.xyz/geo"
+docs_url = "https://github.com/R7lab/r7lab-mcp-actors"
+blurb = "Audits public URLs for AI search readiness, llms.txt, robots.txt crawler rules, Schema.org JSON-LD, and PQC TLS 1.3."
+endpoint = "https://r7ai.xyz/mcp/v1/geo-audit"
+method = "POST"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.01 USDC"
+facilitator = "https://facilitator.payai.network"
+maintainer = false
