@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 41,
+  "count": 43,
   "entries": [
     {
       "slug": "a2a-x402-extension",
@@ -493,6 +493,24 @@
       "checked": "2026-12-28"
     },
     {
+      "slug": "r7lab-geo-audit",
+      "name": "R7Lab GEO Audit",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://r7ai.xyz/geo",
+      "docs_url": "https://github.com/R7lab/r7lab-mcp-actors",
+      "blurb": "Audits public URLs for AI search readiness, llms.txt, robots.txt crawler rules, Schema.org JSON-LD, and PQC TLS 1.3.",
+      "endpoint": "https://r7ai.xyz/mcp/v1/geo-audit",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.01 USDC",
+      "facilitator": "https://facilitator.payai.network",
+      "maintainer": false,
+      "health": "unchecked",
+      "checked": "2026-12-28"
+    },
+    {
       "slug": "slyd-compute",
       "name": "SLYD Compute",
       "kind": "service",
@@ -630,6 +648,24 @@
       "scheme": "exact",
       "live_price": "0.01 USDC",
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "theitoons-brand-brief",
+      "name": "TheIToons Brand Brief",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://app.theitoons.com/developers/brand-brief",
+      "docs_url": "https://app.theitoons.com/developers/brand-brief.md",
+      "blurb": "Brand brief in one call: canonical domain, Google Maps presence, owned vs third-party mentions.",
+      "endpoint": "https://app.theitoons.com/api/v1/brand-brief",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.05 USDC",
+      "facilitator": "https://facilitator.payai.network",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {

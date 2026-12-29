@@ -14,7 +14,7 @@ With x402, a program pays for a single API request over HTTP. The server answers
 
 `README.md`, `entries.json` and `docs/` are generated after the merge: do not edit them. No tokens, presales, airdrops or investment offers. Review within 48 hours. No fork? Use the "Add an x402 entry" issue form.
 
-**41 entries**. On 2026-12-28, 26 of 26 paid APIs answered an unpaid call with a valid 402.
+**43 entries**. On 2026-12-28, 26 of 28 paid APIs answered an unpaid call with a valid 402.
 
 ## Contents
 
@@ -47,6 +47,7 @@ The last check called each endpoint once without paying. The price is for that c
 - [Pinata IPFS Uploads](https://pinata.cloud) - Uploads a public or private file to IPFS without an account. [Docs](https://402.pinata.cloud), `POST https://402.pinata.cloud/v1/pin/public`, 0.001 USDC on Base.
 - [PostalForm](https://postalform.com) - Prints a document and sends it as a letter by post. [Docs](https://postalform.com/agents), `POST https://postalform.com/api/machine/orders`, 3.4 USDC on Base.
 - [Quicknode RPC](https://www.quicknode.com) - JSON-RPC calls to many blockchains, paid per request or from a credit bundle. [Docs](https://www.quicknode.com/docs/build-with-ai/x402-payments), `POST https://x402.quicknode.com/base-mainnet`, 0.001 USDC on Base.
+- [R7Lab GEO Audit](https://r7ai.xyz/geo) - Audits public URLs for AI search readiness, llms.txt, robots.txt crawler rules, Schema.org JSON-LD, and PQC TLS 1.3. [Docs](https://github.com/R7lab/r7lab-mcp-actors), `POST https://r7ai.xyz/mcp/v1/geo-audit`, 0.01 USDC on Base.
 - [SLYD Compute](https://rent.slyd.ai) - Takes a screenshot of a public web page in Chromium, and runs browser and Python jobs. [Docs](https://rent.slyd.ai/llms.txt), `POST https://rent.slyd.ai/v1/jobs/website-screenshot`, 0.001 USDC on Base.
 - [StableEmail](https://stableemail.dev) - Sends an email with one request, from a shared address or from your own subdomain. [Docs](https://stableemail.dev/llms.txt), `POST https://stableemail.dev/api/send`, 0.02 USDC on Base.
 - [StableEnrich](https://stableenrich.dev) - Company, people and web data from several providers, such as Exa, Firecrawl and Google Maps. [Docs](https://stableenrich.dev/llms.txt), `POST https://stableenrich.dev/api/exa/search`, 0.01 USDC on Base.
@@ -54,6 +55,7 @@ The last check called each endpoint once without paying. The price is for that c
 - [Strale](https://strale.io) - Checks business data, such as IBANs, EU VAT rates and US company records. [Docs](https://strale.io/docs), `GET https://api.strale.io/x402/v2/iban-validate`, 0.054 USDC on Base.
 - [Telnyx Text to Speech](https://telnyx.com) - Turns up to 3,000 characters into an MP3, with more than 4,000 voices to choose from. [Docs](https://x402.telnyx.com), `POST https://x402.telnyx.com/v1/audio/speech`, 0.018 USDC on Base.
 - [The Graph](https://thegraph.com) - GraphQL queries to a subgraph through the Graph Foundation gateway. [Docs](https://thegraph.com/docs/en/subgraphs/providers/graph-foundation/x402-payments/), `POST https://gateway.thegraph.com/api/x402/subgraphs/id/5zvR82QoaXYFyDEKLZ9t6v9adgnptxYpKpSbxtgVENFV`, 0.01 USDC on Base.
+- [TheIToons Brand Brief](https://app.theitoons.com/developers/brand-brief) - Brand brief in one call: canonical domain, Google Maps presence, owned vs third-party mentions. [Docs](https://app.theitoons.com/developers/brand-brief.md), `POST https://app.theitoons.com/api/v1/brand-brief`, 0.05 USDC on Base.
 - [Wolfram Alpha by Sponge](https://paysponge.com) - Short answers to maths, science and data questions, served through the Sponge gateway. [Docs](https://products.wolframalpha.com/short-answers-api/documentation), `GET https://wolframalpha.x402.paysponge.com/v1/result`, 0.01 USDC on Base.
 - [You.com Search](https://you.com) - Web and news search results with titles, links and snippets. [Docs](https://you.com/docs/administration/machine-payments/x402), `GET https://api.you.com/v1/search`, 0.005 USDC on Base.
 
